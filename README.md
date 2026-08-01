@@ -1,6 +1,6 @@
 # Federated Learning with Flower
 
-(New) This repository is organised as a **progressive exploration of Federated Learning (FL)** using the **Flower framework**, starting from basic client–server communication and extending to full FL pipelines, including **secure and privacy-preserving implementations**.
+(New updated) This repository is organised as a **progressive exploration of Federated Learning (FL)** using the **Flower framework**, starting from basic client–server communication and extending to full FL pipelines, including **secure and privacy-preserving implementations**.
 
 ---
 
