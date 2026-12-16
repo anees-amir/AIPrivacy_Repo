@@ -1,0 +1,42 @@
+{
+ "mean": {
+  "Local bank recall (avg of 3), %": "80.75450450450451",
+  "Federated recall, %": "84.29054054054055",
+  "Pooled recall, %": "84.05405405405403",
+  "Federated - local, pp": "3.5360360360360374",
+  "Federated - pooled, pp": "0.23648648648648685",
+  "Fewer frauds missed vs local, %": "18.25815664935446"
+ },
+ "95% CI of mean": {
+  "Local bank recall (avg of 3), %": "[79.5, 82.0]",
+  "Federated recall, %": "[83.1, 85.4]",
+  "Pooled recall, %": "[83.0, 85.1]",
+  "Federated - local, pp": "[2.8, 4.3]",
+  "Federated - pooled, pp": "[-0.3, 0.8]",
+  "Fewer frauds missed vs local, %": "[14.9, 21.6]"
+ },
+ "SD (split-to-split)": {
+  "Local bank recall (avg of 3), %": "2.6482936108703203",
+  "Federated recall, %": "2.449707504240049",
+  "Pooled recall, %": "2.324125830950219",
+  "Federated - local, pp": "1.527726565097234",
+  "Federated - pooled, pp": "1.1021026942615757",
+  "Fewer frauds missed vs local, %": "7.188676160623543"
+ },
+ "min": {
+  "Local bank recall (avg of 3), %": "75.67567567567566",
+  "Federated recall, %": "79.05405405405406",
+  "Pooled recall, %": "78.37837837837837",
+  "Federated - local, pp": "0.9009009009009028",
+  "Federated - pooled, pp": "-1.3513513513513487",
+  "Fewer frauds missed vs local, %": "4.878048780487815"
+ },
+ "max": {
+  "Local bank recall (avg of 3), %": "84.68468468468467",
+  "Federated recall, %": "88.51351351351352",
+  "Pooled recall, %": "87.16216216216216",
+  "Federated - local, pp": "6.5315315315315425",
+  "Federated - pooled, pp": "2.0270270270270285",
+  "Fewer frauds missed vs local, %": "31.52173913043482"
+ }
+}
